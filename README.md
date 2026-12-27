@@ -53,7 +53,7 @@ every route built from this molecule (present and future):
 
 ```hcl
 module "api_invoke_permission" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git?ref=<sha>"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git?ref=v1.1.0"
 
   namespace   = var.namespace
   environment = var.environment

@@ -30,7 +30,7 @@
 # auth required) — unchanged from the parent molecule.
 
 module "resource" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-resource-aws.git?ref=351a91d73d68e5334160cd56ed844267e5c89d67"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-resource-aws.git?ref=v1.1.0"
 
   context     = module.this.context
   rest_api_id = var.rest_api_id
@@ -39,7 +39,7 @@ module "resource" {
 }
 
 module "method" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git?ref=2eeef49f20745d13f75515f1a4c776b60163b6db"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git?ref=v1.1.0"
 
   context       = module.this.context
   rest_api_id   = var.rest_api_id
@@ -52,7 +52,7 @@ module "method" {
 }
 
 module "integration" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-integration-aws.git?ref=c9eedb8907fc0a47be8292f26ea89166546edae4"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-integration-aws.git?ref=v1.1.0"
 
   context                 = module.this.context
   rest_api_id             = var.rest_api_id
